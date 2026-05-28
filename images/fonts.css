@@ -1,0 +1,10 @@
+/* Choix de la font pour un wg IHM */
+/* https://wiki2.cognix-systems.net/index.php?title=IHM:Choix_de_la_font_pour_un_wg_IHM */
+
+/* @import url(lib/CMS/fonts/css_fonts_v2/inter.css); */
+
+/* 'DM Sans' */
+@import url(lib/CMS/fonts/css_fonts_v2/dmsans-regular.css);
+
+/* 'Arsenal' */
+@import url(lib/CMS/fonts/css_fonts_v2/arsenal.css);
